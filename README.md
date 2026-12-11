@@ -260,28 +260,7 @@ These are separate analyses:
 
 The local analysis uses labeled target-cohort data and should not be described as zero-shot threshold transfer.
 
-## Limitations
 
-The manuscript identifies the following limitations:
-
-- Continued pretraining is studied for one foundation-encoder family (CXformer-S), with RAD-DINO as one additional chest-encoder reference.
-- Seed counts vary: five for primary InfoNCE, three for adult controls and fine-tuned models, one to three for other objective configurations, and one for RAD-DINO and the non-adapted encoder.
-- The dose-response and alternative-preprocessing controls use single runs; component contrasts are directional.
-- The fine-tuning and ImageNet reference recipes were not tuned, and GPU fine-tuning was not bitwise reproducible.
-- Unsupervised domain adaptation was not compared.
-- NIH ChestX-ray14 belongs to a collection included in CXformer pretraining; image-level overlap with the pretraining subset was not verified.
-- The VinDr-CXR adult control is not listed among CXformer's pretraining collections, but it comes from the same country as VinDr-PCXR. Age was recorded for only 1,156 of 4,468 images, so adulthood could not be verified for every image.
-- Adult and pediatric image pools differ in hospital and disease spectrum; the controls do not isolate age as the only varying factor.
-- Patient-level independence could not be verified for all cohorts. Kermany grouping uses filename-derived identifiers; VinDr-PCXR and Nigeria did not provide usable patient identifiers in the evaluated releases.
-- The Nigerian cohort is small (190 images) and lacks image-level acquisition-site information.
-- VinDr-PCXR PNG renderings were compared with DICOM files in a random sample of 300 images; two Normal PNG images were missing.
-- The strict VinDr-PCXR positive definition excludes co-diagnoses; strict and broad analyses overlap and are not independent cohorts.
-- Regional masking is an intervention-based audit, not a lung segmentation analysis. The ellipse is a geometric proxy, and the patch eligibility mask used in SSL is not a lung mask.
-- Attribution maps were exploratory and were not validated by radiologists.
-- Local recalibration uses labeled target data and only 75 positive images in the official VinDr-PCXR test partition.
-- No prospective or clinical evaluation was performed.
-
-The findings should therefore be interpreted as a controlled research analysis of representation adaptation and external evaluation, not as evidence of clinical diagnostic performance.
 
 ## Citation
 
